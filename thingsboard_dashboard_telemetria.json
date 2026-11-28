@@ -1,0 +1,2081 @@
+{
+  "title": "Telemetría A7670",
+  "image": null,
+  "mobileHide": false,
+  "mobileOrder": null,
+  "configuration": {
+    "description": "Panel del equipo de telemetría A7670 (entradas, salidas, alarma, señal, canal y memoria).",
+    "widgets": {
+      "9e14e4b8-7fa9-43af-91c0-8cef65bcd85e": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "alarma",
+                  "type": "timeseries",
+                  "label": "Alarma",
+                  "color": "#d32f2f",
+                  "settings": {},
+                  "_hash": 0.1948622814050393,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": true,
+                  "postFuncBody": "return value == 1 ? 'ALARMA' : 'Sin alarma';"
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Alarma",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "warning",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=value;return (v==1||(''+v).indexOf('ALARMA')>=0)?'#d32f2f':'#2e7d32';",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=value;return (v==1||(''+v).indexOf('ALARMA')>=0)?'#d32f2f':'#2e7d32';",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:alert",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "9e14e4b8-7fa9-43af-91c0-8cef65bcd85e"
+      },
+      "355163b9-b136-4ba7-be2e-ffd001354544": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "red",
+                  "type": "timeseries",
+                  "label": "Canal",
+                  "color": "#1976d2",
+                  "settings": {},
+                  "_hash": 0.8286396288230524,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Canal de salida",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "router",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=''+value;return v=='WiFi'?'#1976d2':(v.indexOf('vil')>=0?'#f57c00':'#9e9e9e');",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=''+value;return v=='WiFi'?'#1976d2':(v.indexOf('vil')>=0?'#f57c00':'#9e9e9e');",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:access-point",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "355163b9-b136-4ba7-be2e-ffd001354544"
+      },
+      "24df37b6-a70e-4452-bdf9-bf82c4c25bdf": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "senal",
+                  "type": "timeseries",
+                  "label": "Señal",
+                  "color": "#2e7d32",
+                  "settings": {},
+                  "_hash": 0.2879669007749647,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Señal celular",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "/31",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "mdi:signal",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "return value<10?'#d32f2f':(value<20?'#f57c00':'#2e7d32');",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "return value<10?'#d32f2f':(value<20?'#f57c00':'#2e7d32');",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:signal",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "24df37b6-a70e-4452-bdf9-bf82c4c25bdf"
+      },
+      "11478c29-dcff-41b0-8a91-b829313097f9": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "heap",
+                  "type": "timeseries",
+                  "label": "Heap",
+                  "color": "#00897b",
+                  "settings": {},
+                  "_hash": 0.7242755500970982,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": true,
+                  "postFuncBody": "return Math.round(value/1024);"
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Memoria libre",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "KB",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "memory",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "constant",
+              "color": "#00897b",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "constant",
+              "color": "#00897b",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:memory",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "11478c29-dcff-41b0-8a91-b829313097f9"
+      },
+      "2fe12041-46a0-4bd9-a020-2ee12da0ccd9": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "uptime_s",
+                  "type": "timeseries",
+                  "label": "Uptime",
+                  "color": "#5e35b1",
+                  "settings": {},
+                  "_hash": 0.8745127252052111,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var s=value,d=Math.floor(s/86400);s-=d*86400;var h=Math.floor(s/3600);s-=h*3600;var m=Math.floor(s/60);return (d?d+'d ':'')+(h?h+'h ':'')+m+'m';"
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Encendido",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "mdi:clock-outline",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "constant",
+              "color": "#5e35b1",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "constant",
+              "color": "#5e35b1",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:clock-outline",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "2fe12041-46a0-4bd9-a020-2ee12da0ccd9"
+      },
+      "e6f477e6-30f0-4b29-b234-5df210a2d648": {
+        "typeFullFqn": "system.cards.value_card",
+        "type": "latest",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "sd_ok",
+                  "type": "timeseries",
+                  "label": "SD",
+                  "color": "#2e7d32",
+                  "settings": {},
+                  "_hash": 0.9069535889207937,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": true,
+                  "postFuncBody": "return value == 1 ? 'OK' : 'FALLA';"
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Tarjeta SD",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "layout": "square",
+            "autoScale": true,
+            "showLabel": true,
+            "labelFont": {
+              "family": "Roboto",
+              "size": 16,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "labelColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.54)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showIcon": true,
+            "icon": "sd_card",
+            "iconSize": 40,
+            "iconSizeUnit": "px",
+            "iconColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=value;return (v==1||(''+v)=='OK')?'#2e7d32':'#d32f2f';",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "valueFont": {
+              "family": "Roboto",
+              "size": 36,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "500",
+              "lineHeight": "1.2"
+            },
+            "valueColor": {
+              "type": "function",
+              "color": "#333333",
+              "colorFunction": "var v=value;return (v==1||(''+v)=='OK')?'#2e7d32':'#d32f2f';",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "showDate": true,
+            "dateFormat": {
+              "format": null,
+              "lastUpdateAgo": true,
+              "custom": false
+            },
+            "dateFont": {
+              "family": "Roboto",
+              "size": 12,
+              "sizeUnit": "px",
+              "style": "normal",
+              "weight": "400",
+              "lineHeight": "1.2"
+            },
+            "dateColor": {
+              "type": "constant",
+              "color": "rgba(0,0,0,0.38)",
+              "colorFunction": "",
+              "rangeList": {
+                "advancedMode": false,
+                "range": [],
+                "rangeAdvanced": []
+              },
+              "gradient": {
+                "advancedMode": false,
+                "gradient": [],
+                "gradientAdvanced": [],
+                "minValue": 0,
+                "maxValue": 100
+              }
+            },
+            "background": {
+              "type": "color",
+              "color": "#FFFFFF",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            }
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:sd",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "e6f477e6-30f0-4b29-b234-5df210a2d648"
+      },
+      "048bedd7-83d3-4c49-ab38-07e6f8a4d5fa": {
+        "typeFullFqn": "system.cards.entities_table",
+        "type": "latest",
+        "sizeX": 12,
+        "sizeY": 8,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "ent1",
+                  "type": "timeseries",
+                  "label": "Ent 1",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.5887805820890738,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent2",
+                  "type": "timeseries",
+                  "label": "Ent 2",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.5808237969366554,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent3",
+                  "type": "timeseries",
+                  "label": "Ent 3",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0541022465743635,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent4",
+                  "type": "timeseries",
+                  "label": "Ent 4",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.2569782478922874,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent5",
+                  "type": "timeseries",
+                  "label": "Ent 5",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9136678044459488,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent6",
+                  "type": "timeseries",
+                  "label": "Ent 6",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.4455787099672721,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent7",
+                  "type": "timeseries",
+                  "label": "Ent 7",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7904902351008191,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent8",
+                  "type": "timeseries",
+                  "label": "Ent 8",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.4755769469771404,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent9",
+                  "type": "timeseries",
+                  "label": "Ent 9",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6718646013698946,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent10",
+                  "type": "timeseries",
+                  "label": "Ent 10",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.3625033653212074,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent11",
+                  "type": "timeseries",
+                  "label": "Ent 11",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6500984350868837,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent12",
+                  "type": "timeseries",
+                  "label": "Ent 12",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.2754907824104863,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent13",
+                  "type": "timeseries",
+                  "label": "Ent 13",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.8132822431552156,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent14",
+                  "type": "timeseries",
+                  "label": "Ent 14",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.4858325395543202,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent15",
+                  "type": "timeseries",
+                  "label": "Ent 15",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.4019938222028745,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent16",
+                  "type": "timeseries",
+                  "label": "Ent 16",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.034435249090547,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent17",
+                  "type": "timeseries",
+                  "label": "Ent 17",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.1354059000767402,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent18",
+                  "type": "timeseries",
+                  "label": "Ent 18",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0705356109036824,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent19",
+                  "type": "timeseries",
+                  "label": "Ent 19",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.2970225706132685,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "ent20",
+                  "type": "timeseries",
+                  "label": "Ent 20",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0808255224896609,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Entradas",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "entitiesTitle": "",
+            "enableSearch": false,
+            "displayEntityName": false,
+            "displayEntityLabel": false,
+            "enableSelectColumnDisplay": false,
+            "displayPagination": true,
+            "defaultPageSize": 25,
+            "defaultSortOrder": "entityName"
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:import",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "048bedd7-83d3-4c49-ab38-07e6f8a4d5fa"
+      },
+      "4ddca8fe-a041-49ce-9bc4-354200c106fa": {
+        "typeFullFqn": "system.cards.entities_table",
+        "type": "latest",
+        "sizeX": 12,
+        "sizeY": 8,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "deviceId": null,
+              "dataKeys": [
+                {
+                  "name": "sal1",
+                  "type": "timeseries",
+                  "label": "Sal 1",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7319867961615032,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal2",
+                  "type": "timeseries",
+                  "label": "Sal 2",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.5931552504256836,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal3",
+                  "type": "timeseries",
+                  "label": "Sal 3",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6845746023603363,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal4",
+                  "type": "timeseries",
+                  "label": "Sal 4",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.3975993990460602,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal5",
+                  "type": "timeseries",
+                  "label": "Sal 5",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9680560905774482,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal6",
+                  "type": "timeseries",
+                  "label": "Sal 6",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9673439118086848,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal7",
+                  "type": "timeseries",
+                  "label": "Sal 7",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0902080183459232,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal8",
+                  "type": "timeseries",
+                  "label": "Sal 8",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.2694348460841091,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal9",
+                  "type": "timeseries",
+                  "label": "Sal 9",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6733191367428438,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal10",
+                  "type": "timeseries",
+                  "label": "Sal 10",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.1320293516164897,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal11",
+                  "type": "timeseries",
+                  "label": "Sal 11",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9539065664096803,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal12",
+                  "type": "timeseries",
+                  "label": "Sal 12",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7382139057989126,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal13",
+                  "type": "timeseries",
+                  "label": "Sal 13",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0148983412530668,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal14",
+                  "type": "timeseries",
+                  "label": "Sal 14",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6023591795111054,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal15",
+                  "type": "timeseries",
+                  "label": "Sal 15",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.5089737499001243,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal16",
+                  "type": "timeseries",
+                  "label": "Sal 16",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.8948591189979201,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal17",
+                  "type": "timeseries",
+                  "label": "Sal 17",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9263135525791646,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal18",
+                  "type": "timeseries",
+                  "label": "Sal 18",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.3660277623146414,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal19",
+                  "type": "timeseries",
+                  "label": "Sal 19",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6678500712145653,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal20",
+                  "type": "timeseries",
+                  "label": "Sal 20",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.2731363036330765,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal21",
+                  "type": "timeseries",
+                  "label": "Sal 21",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.906093201430993,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal22",
+                  "type": "timeseries",
+                  "label": "Sal 22",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7083439022623801,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal23",
+                  "type": "timeseries",
+                  "label": "Sal 23",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.8810495862996058,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal24",
+                  "type": "timeseries",
+                  "label": "Sal 24",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.0766590132164742,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal25",
+                  "type": "timeseries",
+                  "label": "Sal 25",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9147507826974339,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                },
+                {
+                  "name": "sal26",
+                  "type": "timeseries",
+                  "label": "Sal 26",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.6601575766267952,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            }
+          },
+          "showTitle": true,
+          "title": "Salidas",
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "margin": "0px",
+          "borderRadius": "8px",
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "units": "",
+          "decimals": 0,
+          "settings": {
+            "entitiesTitle": "",
+            "enableSearch": false,
+            "displayEntityName": false,
+            "displayEntityLabel": false,
+            "enableSelectColumnDisplay": false,
+            "displayPagination": true,
+            "defaultPageSize": 26,
+            "defaultSortOrder": "entityName"
+          },
+          "configMode": "advanced",
+          "showTitleIcon": true,
+          "titleIcon": "mdi:export",
+          "iconColor": "#5469FF"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "4ddca8fe-a041-49ce-9bc4-354200c106fa"
+      },
+      "1e2531e7-6b7f-47ba-81c6-69d46db5c5c5": {
+        "typeFullFqn": "system.cards.timeseries_table",
+        "type": "timeseries",
+        "sizeX": 24,
+        "sizeY": 8,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "entityAliasId": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+              "filterId": null,
+              "dataKeys": [
+                {
+                  "name": "evento",
+                  "type": "timeseries",
+                  "label": "Evento",
+                  "color": "#455a64",
+                  "settings": {},
+                  "_hash": 0.5006588075537446,
+                  "aggregationType": "NONE",
+                  "units": null,
+                  "decimals": null,
+                  "funcBody": null,
+                  "usePostProcessing": false,
+                  "postFuncBody": null
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              },
+              "latestDataKeys": []
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "realtimeType": 1,
+              "timewindowMs": 86400000
+            },
+            "aggregation": {
+              "type": "NONE",
+              "limit": 500
+            }
+          },
+          "showTitle": true,
+          "title": "Eventos del equipo",
+          "backgroundColor": "#fff",
+          "color": "rgba(0,0,0,0.87)",
+          "padding": "8px",
+          "settings": {
+            "showTimestamp": true,
+            "displayPagination": true,
+            "defaultPageSize": 15,
+            "enableSearch": true,
+            "enableSelectColumnDisplay": false
+          },
+          "dropShadow": true,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false,
+          "widgetStyle": {},
+          "actions": {},
+          "showTitleIcon": true,
+          "titleIcon": "mdi:history",
+          "iconColor": "#5469FF",
+          "displayTimewindow": true,
+          "configMode": "basic"
+        },
+        "row": 0,
+        "col": 0,
+        "id": "1e2531e7-6b7f-47ba-81c6-69d46db5c5c5"
+      }
+    },
+    "states": {
+      "default": {
+        "name": "Telemetría A7670",
+        "root": true,
+        "layouts": {
+          "main": {
+            "widgets": {
+              "9e14e4b8-7fa9-43af-91c0-8cef65bcd85e": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 0,
+                "col": 0,
+                "mobileHide": false
+              },
+              "355163b9-b136-4ba7-be2e-ffd001354544": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 0,
+                "col": 6,
+                "mobileHide": false
+              },
+              "24df37b6-a70e-4452-bdf9-bf82c4c25bdf": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 0,
+                "col": 12,
+                "mobileHide": false
+              },
+              "11478c29-dcff-41b0-8a91-b829313097f9": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 0,
+                "col": 18,
+                "mobileHide": false
+              },
+              "2fe12041-46a0-4bd9-a020-2ee12da0ccd9": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 4,
+                "col": 0,
+                "mobileHide": false
+              },
+              "e6f477e6-30f0-4b29-b234-5df210a2d648": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 4,
+                "col": 6,
+                "mobileHide": false
+              },
+              "048bedd7-83d3-4c49-ab38-07e6f8a4d5fa": {
+                "sizeX": 12,
+                "sizeY": 8,
+                "row": 8,
+                "col": 0,
+                "mobileHide": false
+              },
+              "4ddca8fe-a041-49ce-9bc4-354200c106fa": {
+                "sizeX": 12,
+                "sizeY": 8,
+                "row": 8,
+                "col": 12,
+                "mobileHide": false
+              },
+              "1e2531e7-6b7f-47ba-81c6-69d46db5c5c5": {
+                "sizeX": 24,
+                "sizeY": 8,
+                "row": 16,
+                "col": 0,
+                "mobileHide": false
+              }
+            },
+            "gridSettings": {
+              "backgroundColor": "#eeeeee",
+              "columns": 24,
+              "margin": 10,
+              "outerMargin": true,
+              "backgroundSizeMode": "100%"
+            }
+          }
+        }
+      }
+    },
+    "entityAliases": {
+      "561ed183-7cc2-448d-ab56-c0163d1552a1": {
+        "id": "561ed183-7cc2-448d-ab56-c0163d1552a1",
+        "alias": "Equipo",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "Telemetria"
+        }
+      }
+    },
+    "filters": {},
+    "timewindow": {
+      "realtime": {
+        "realtimeType": 1,
+        "timewindowMs": 86400000
+      },
+      "aggregation": {
+        "type": "NONE",
+        "limit": 25000
+      }
+    },
+    "settings": {
+      "stateControllerId": "entity",
+      "showTitle": true,
+      "showDashboardsSelect": true,
+      "showEntitiesSelect": true,
+      "showDashboardTimewindow": true,
+      "showDashboardExport": true,
+      "toolbarAlwaysOpen": true,
+      "titleColor": "rgba(0,0,0,0.870588)"
+    }
+  },
+  "name": "Telemetría A7670"
+}

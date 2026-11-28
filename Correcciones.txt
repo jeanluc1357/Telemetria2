@@ -1,0 +1,48 @@
+Correcciones:
+
+-Los SMS y demas retardos no deberian con la lectura de las entradas digitales y la escritura de las salidas digitales (por ejemplo las salidas digitales que señalizan el estado de las entradas digitales), va a haber otros leds de señalizacion, cuyo estado tampoco deberia esperar a las esperas de los SMS. Que te parece poner el asunto SMS y sus retardos en un nucleo y el resto de las cosas en otro ?, o en diferentes tareas con banderas que permitan saber el resultado de los SMS para poder seguir. Esto que digo para los SMS y sus retardos se extiende a todo lo que implique retardo. Dime que opinas antes de hacer cambios.
+-Contemplar entradas analogicas, dar alarma si esta fuera de rango, usar dos patas analogicas de las que estan desocupadas.
+-Cargar especificaciones y licitacion para verificar si estoy cumpliendo lo pedido.
+-Hacer conmit a un repositorio
+-Puedo usar otro SPI para no compartirlo con la SD ?, tengo patas disponibles ?.
+-Puedo usar OTA, si no tengo suficiente espacio en la memoria Flash para dos particiones, usando la memoria SD ?
+-Vale la pena mandar el estado de las entradas por MQTT ?
+-Ver dashboard de Orlando
+
+
+
+-Una vez definidas las alarmas, ya sea por entradas que la disparen o entradas combinadas, en el comando estado, deberia devolver si hay alarma o no la hay, quizas se puede poner un icono adelante.
+
+
+
+
+-El cable de red estaba desconectado, aviso que no estaba conectado, pero cuando conecte el cable no aviso que estaba conectado.
+-Tiene que tener un comando para llevarlo a estado de fabrica.
+-Poder ponerlo y sacarlo de de modo AP por SMS, muestra una pagina donde poder configurar todo lo que se pueda configurar.
+-Tengo que tener alguna manera de poder configurar los parametros WIFI.
+-presiono ayuda en el AP, la pagina WEB y no ayuda
+-Numero de serie, modelo, ubicacion
+
+Ayudame a conectar platformio.mcp a ti y enseñame como usarlo.
+
+-Deja un espacio entre Entrada n y Administardor (PIN entes del comando): para que se note que es un titulo. O algo para que se note mas por ejemplo ** antes del titulo y ** despues del titulo o lo que se te ocurra.
+-No te parece enviar un mensaje cuando se inicia el dispositivo y el motivo del reinicio.
+-Cada numero de telefono, debe tener indicado si se le enviara SMS (todos por defecto), Que cambio de entrada se enviara (todas por defecto). Se deberia tambien poder crear avisos ante combinacion de estado de entradas, por ejemplo si Ent1 == 0 , Ent3 == 1 y Ent15 == 0, enviar un mensaje a quien corresponda, esta condicion debe tener un mensaje que se envia cuando se da este estao y otro mensaje cuando sale de ese estado, todavia no lo implementes, pero dime como lo harias.
+-Quiero poder programar el dispositivo por Internet (me da un poco de miedo), por WIFI, poniendo el dispositivo como un AP (me parece mas seguro porque el alcance es mas local) o por bluetooth. Tambien quisiera poder usar OTA para actualizar el firmware, pero se que debo dejar una porcion equivalente de codigo usado como libre para poder hacerlo y todavia me falta codigo (por ejemplo quiero usar mensajes por MQTT), por eso tengo miedo que no me alcance la flash del micro, que sugieres ?
+-Puedo hacer llamadas y enviar audio almacenado en la SD con este hardware ?
+
+
+
+
+-Cada entrada digital, tiene que tener una etiqueta (programable por software), una salida indicara el estado de esa entrada (con un led), esa salida entonces esta asociada a una de las 20 entradas (20 salidas). A cada entrada se le deberia poder asignar un estado que indica si debe o no enviar mensaje por SMS en caso de cambio. Tambien tendria que tener un mensaje de acuerdo a si esta alto o si esta bajo. Hay mensajes por default pero se deben poder programar. Cuando imprimo por SMS el estado de las entradas, si la entrada tiene mensaje, pongo la etiqueta de la entrada y el mensaje asociado, si no, pongo la etiqueta y el estado de la entrada. Las salidas asociadas, en el mensaje SMS, hay que imprimir las que no estan asociadas a entradas. Las etiquetas por Default seran Ent1, Ent2, etc (o si se te ocurre algo que quede mejor hazlo).
+-No se entienden bien los logs (te adjunto una imagen de mi celular), proponeme otra manera de mostrar la informacion para que sea mas clara.
+-Si tuvieras que subir el archivo log a algun sitio de internet para posteriormente descargarlo (mandando un comando por SMS), que sitio propondrias para que sea profesional ? (es un dispositivo de telemetria).
+
+
+-Puedo usar el otro SPI ?
+-Aparentemente la INT de la placa Ethernet no la esta usando, averiguar para que sirve e implementar si vale la pena o quitar el cable.
+ Sonnet 5.5 esfuerzo medio
+
+
+
+
